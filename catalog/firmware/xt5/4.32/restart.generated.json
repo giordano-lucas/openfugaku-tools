@@ -1,0 +1,127 @@
+{
+  "$schema": "https://fujimod.com/schemas/restart.generated.schema.json",
+  "schema": 2,
+  "id": "xt5-432-restart",
+  "firmware_id": "xt5-432",
+  "product": "X-T5",
+  "internal_version": "2.18",
+  "code_alias": 0,
+  "code_checks": [
+    {
+      "name": "power_off_sender",
+      "address": 46630648,
+      "size": 248,
+      "sha256": "d31c19b5a3d5b5ccec4572aa9356510b0ebe73145adee420554fb864bc9fb0d2"
+    },
+    {
+      "name": "power_off",
+      "address": 48004452,
+      "size": 332,
+      "sha256": "938bee38a2599bac00b906c640a93098036b83a8fc8cfc5ffdb1b011f87b9a12"
+    },
+    {
+      "name": "power_cut",
+      "address": 20448120,
+      "size": 480,
+      "sha256": "2b0c74f95de281eebcfeb9030c75ea809f44f240689993cfdad0c3735d0b4c65"
+    },
+    {
+      "name": "console_handler",
+      "address": 20161448,
+      "size": 300,
+      "sha256": "3e9848f601b1893ae303ee650780b473c7a86f8790513cff9706f996fe303c55"
+    },
+    {
+      "name": "console_callback",
+      "address": 46176020,
+      "size": 768,
+      "sha256": "5ef9298d379cc245b5d353135696e65bf47c568dbe2d1ba9b341b7a8aa78a073"
+    },
+    {
+      "name": "data_cache_clean",
+      "address": 21796524,
+      "size": 264,
+      "sha256": "4e7e95837cf4e648f7bdfce0aa3050c9195f31d47643d4a6fc7a6c8003d39a1f"
+    },
+    {
+      "name": "instruction_cache_sync",
+      "address": 374904,
+      "size": 380,
+      "sha256": "da344f492ec3bd2a4a75c92be95d1a1e36b0977a233f63c12163047201bfedcf"
+    }
+  ],
+  "mechanism": {
+    "transport": {
+      "kind": "console_callback",
+      "slot": 33572552,
+      "stock_callback": 46176020,
+      "stub_area": 5046208,
+      "stub_bytes": 64,
+      "translation": [
+        {
+          "address": 672560,
+          "size": 8,
+          "value": 778240
+        },
+        {
+          "address": 778240,
+          "size": 8,
+          "value": 790531
+        },
+        {
+          "address": 790544,
+          "size": 8,
+          "value": 4195849
+        }
+      ],
+      "ready_words": [
+        {
+          "address": 29487648,
+          "size": 4,
+          "value": 1
+        },
+        {
+          "address": 29487652,
+          "size": 4,
+          "value": 15
+        },
+        {
+          "address": 35778472,
+          "size": 4,
+          "value": 655361
+        }
+      ],
+      "data_cache_clean": 21796744,
+      "instruction_cache_sync": 374928
+    },
+    "sender": 46630648,
+    "request": 135,
+    "request_offset": 0,
+    "deadline_offset": 4,
+    "parameter_bytes": 12,
+    "ui": {
+      "mode_address": 39800600,
+      "mode_size": 4,
+      "rec_mode": 3,
+      "pending_mode_address": null,
+      "menu_active_address": null
+    },
+    "power_off": {
+      "entry": 48004452,
+      "halt": 48004780,
+      "power_cut": 20448120,
+      "request_deadline_offset": 8,
+      "alarm": {
+        "seconds": [
+          37,
+          38
+        ],
+        "enable": 18,
+        "enable_value": 257
+      },
+      "deadline_parameter": null,
+      "rollover_parameter": 5,
+      "fixed_interval": null
+    }
+  }
+}
